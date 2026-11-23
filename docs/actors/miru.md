@@ -6,10 +6,10 @@
 
 ## 公开资料
 
-- 生日：1999-11-29；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-17
-- 身高（cm）：157；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-17
-- 三围（cm）：{"bust": 82, "waist": 54, "hip": 84}；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-17
-- 罩杯：E；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-17
+- 生日：1999-11-29；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-23
+- 身高（cm）：157；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-23
+- 三围（cm）：{"bust": 82, "waist": 54, "hip": 84}；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-23
+- 罩杯：E；[来源](https://cmore.jp/official/model-miru.html)；核对：2026-11-23
 
 ## 履历
 

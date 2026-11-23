@@ -7,7 +7,7 @@
     "official": {
       "title": "C-more 官方个人页",
       "url": "https://cmore.jp/official/model-miru.html",
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-11-23",
       "response_sha256": "62b6b938bfd05995b94c2819df8cc570469dc07cd95269f12edbf06332dae92d"
     }
   },
@@ -15,12 +15,12 @@
     "birthday": {
       "value": "1999-11-29",
       "source": "official",
-      "checked_at": "2026-11-17"
+      "checked_at": "2026-11-23"
     },
     "height_cm": {
       "value": 157,
       "source": "official",
-      "checked_at": "2026-11-17"
+      "checked_at": "2026-11-23"
     },
     "measurements_cm": {
       "value": {
@@ -29,12 +29,12 @@
         "hip": 84
       },
       "source": "official",
-      "checked_at": "2026-11-17"
+      "checked_at": "2026-11-23"
     },
     "cup": {
       "value": "E",
       "source": "official",
-      "checked_at": "2026-11-17"
+      "checked_at": "2026-11-23"
     }
   },
   "career": [

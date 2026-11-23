@@ -6,10 +6,10 @@
 
 ## 公开资料
 
-- 生日：1998-03-31；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-17
-- 身高（cm）：157；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-17
-- 三围（cm）：{"bust": 80, "waist": 58, "hip": 83}；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-17
-- 罩杯：B；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-17
+- 生日：1998-03-31；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-23
+- 身高（cm）：157；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-23
+- 三围（cm）：{"bust": 80, "waist": 58, "hip": 83}；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-23
+- 罩杯：B；[来源](https://cmore.jp/official/model-akari.html)；核对：2026-11-23
 
 ## 履历
 

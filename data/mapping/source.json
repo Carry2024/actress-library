@@ -2,8 +2,8 @@
   "url": "https://raw.githubusercontent.com/li-peifeng/Jav-Actors-Mapping/main/mapping_actor.xml",
   "repository": "https://github.com/li-peifeng/Jav-Actors-Mapping",
   "note": "底表暂用 NGi 作者维护的 Jav-Actors-Mapping 精简表；是否与 NGi 内置默认表一致未经官方确认。可用 update-base --file 改为从 NGi 容器拷出的默认表。",
-  "checked_at": "2026-11-17",
+  "checked_at": "2026-11-23",
   "last_origin": "https://raw.githubusercontent.com/li-peifeng/Jav-Actors-Mapping/main/mapping_actor.xml",
-  "records": 29056,
-  "sha256": "bb296c8fdf05679371ad3d2209b45f7f8c1d44f60da1f13162f88c4d54eb03a3"
+  "records": 27980,
+  "sha256": "5178c1ab69d832bb2ccd2bf7ac5387545d24ae5f0c0594f37dbd2d07b3b48f8d"
 }
